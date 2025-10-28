@@ -1,1 +1,0 @@
-# Smarter-Property-Pricing-A-Regression-Powered-Forecasting-Model
